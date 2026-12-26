@@ -7,6 +7,8 @@ Free and open source, for Mac. Bring your own AI: Claude Code, Codex, Ollama, or
 
 <p align="center"><a href="https://libbrew.github.io/roundtable/">Website</a> · <a href="https://github.com/libbrew/roundtable/releases/latest">Download</a></p>
 
+[![Watch the 30-second intro](docs/img/intro-poster.jpg)](https://libbrew.github.io/roundtable/#video)
+
 ![Roundtable with a finished chat on the left and a live preview of what the team built on the right](docs/img/app-light.png)
 
 ## Download
