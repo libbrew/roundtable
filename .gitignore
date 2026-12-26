@@ -1,0 +1,6 @@
+.DS_Store
+.build/
+dist/
+message-to-anthropic.md
+claude-meets-the-team.md
+tip-calculator-sample/

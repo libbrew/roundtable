@@ -1,0 +1,14 @@
+{
+  "fill" : { "solid" : "display-p3:0.97000,0.80000,0.27000,1.00000" },
+  "groups" : [ {
+    "layers" : [ {
+      "glass" : false,
+      "image-name-specializations" : [ { "value" : "light.png" }, { "appearance" : "dark", "value" : "dark.png" } ],
+      "name" : "picture"
+    } ],
+    "shadow" : { "kind" : "none", "opacity" : 0 },
+    "specular" : false,
+    "translucency" : { "enabled" : false, "value" : 0 }
+  } ],
+  "supported-platforms" : { "squares" : [ "macOS" ] }
+}
